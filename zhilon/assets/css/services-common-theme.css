@@ -29,13 +29,11 @@ header {
 
 /* Transforming Section */
 .SDS-transforming {
-    background: white !important;
+    
     color: var(--white) !important;
 }
 
-.SDS-transforming .fw--B {
-    color: var(--teal-light) !important;
-}
+
 
 /* What We Do / Deliver Section */
 .SDS-what-we-do, .bg--Cblue {
@@ -64,9 +62,7 @@ header {
     color: var(--navy-dark) !important;
 }
 
-.SDS-transform-ideas .fw--M {
-    color: var(--teal-primary) !important;
-}
+
 
 /* Innovation / Firebase Section */
 .SDS-innovation {
@@ -145,60 +141,15 @@ header {
     color: var(--white) !important;
 }
 
-/* Journey Leaders / Testimonials Section */
-.SDS-journey-leaders {
-    background: var(--gray-light) !important;
-}
 
-.SDS-journey-leaders .h3 {
-    color: var(--navy-dark) !important;
-}
 
-.SDS-journey-leaders .h5 {
-    color: var(--teal-primary) !important;
-}
 
-/* Real Impact Section */
-.SDS-real-impact {
-    background: var(--white) !important;
-}
 
-.SDS-real-impact .h3 {
-    color: var(--navy-dark) !important;
-}
 
-.SDS-real-impact .c--Cgray2 {
-    color: var(--gray-dark) !important;
-}
 
-.SDS-real-impact .badge {
-    background: var(--teal-primary) !important;
-    color: var(--white) !important;
-}
 
-/* CTA Buttons */
-.c2a {
-    background: var(--teal-primary) !important;
-    color: var(--white) !important;
-    border: 2px solid var(--teal-primary) !important;
-    transition: all 0.3s ease;
-}
 
-.c2a:hover {
-    background: var(--teal-dark) !important;
-    border-color: var(--teal-dark) !important;
-    transform: translateX(5px);
-}
 
-.c2a-org {
-    background: var(--teal-primary) !important;
-    border-color: var(--teal-primary) !important;
-}
-
-.c2a-org:hover {
-    background: var(--teal-light) !important;
-    border-color: var(--teal-light) !important;
-}
 
 /* Breadcrumb */
 .breadcrumb {

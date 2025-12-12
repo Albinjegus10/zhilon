@@ -4,7 +4,7 @@
     --navy-medium: #1a2942;
     --navy-light: #2d3e5f;
     --teal-primary: #14b8a6;
-    --teal-light: #2dd4bf;
+    --teal-light: #0052cc;
     --teal-dark: #0d9488;
     --white: #ffffff;
     --gray-light: #f8fafc;
@@ -27,7 +27,7 @@ header {
 }
 
 .SDS-transforming .fw--B {
-    color: var(--teal-light) !important;
+    color: #0052cc !important;
 }
 
 .SDS-what-we-do {
@@ -131,8 +131,8 @@ header {
 }
 
 .c2a-org:hover {
-    background: var(--teal-light) !important;
-    border-color: var(--teal-light) !important;
+    background: #0052cc !important;
+    border-color: #0052cc !important;
 }
 
 .breadcrumb {
@@ -140,7 +140,7 @@ header {
 }
 
 .breadcrumb .c--Cwhite a {
-    color: var(--teal-light) !important;
+    color: #0052cc !important;
 }
 
 .c--Cwhite {
