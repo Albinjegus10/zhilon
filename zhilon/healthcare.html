@@ -10,15 +10,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="format-detection" content="telephone=no">
 <meta name="_token" content="spUaFQXFr6hBfEOtiQY3G502WUbQtfrSb14h7p2d" />
-<link rel="shortcut icon" href="assets/img/fav-iconf9e3.svg?v=1.1" />
-<link rel="icon" type="image/svg" href="assets/img/fav-iconf9e3.svg?v=1.1" sizes="32x32" />
-<link rel="icon" type="image/svg" href="assets/img/fav-iconf9e3.svg?v=1.1" sizes="16x16" />
+<link rel="shortcut icon" href="assets/images/fav-iconf9e3.svg?v=1.1" />
+<link rel="icon" type="image/svg" href="assets/images/fav-iconf9e3.svg?v=1.1" sizes="32x32" />
+<link rel="icon" type="image/svg" href="assets/images/fav-iconf9e3.svg?v=1.1" sizes="16x16" />
 <title>
-    Health Tech &amp; Health Care Consulting | Sundew
+    Health Tech &amp; Health Care Consulting | Zhilon
     
 </title>
 
-<meta property="og:image" content="assets/img/schema_sundewf9e3.jpg?v=1.1" />
+<meta property="og:image" content="assets/images/schema_zhilonf9e3.jpg?v=1.1" />
 
 
 
@@ -37,8 +37,8 @@
 <!-- Facebook Open Graph Tags -->
 <meta property="og:locale" content="en_US" />
 <meta property="og:type" content="Article" />
-    <meta property="og:title" content="Health Tech &amp; Health Care Consulting | Sundew" />
-<meta property="og:site_name" content="Sundew - Digital Transformation and Consulting Company" />
+    <meta property="og:title" content="Health Tech &amp; Health Care Consulting | Zhilon" />
+<meta property="og:site_name" content="Zhilon - Digital Transformation and Consulting Company" />
 <meta property="og:url" content="healthcare.html" />
 
     <meta property="og:description" content="Sundew’s healthcare consulting helps organizations digitize their operations, improve patient outcomes, and stay competitive in an evolving digital landscape." />
@@ -48,17 +48,46 @@
 
 
 
-    <meta property="twitter:title" content="Health Tech &amp; Health Care Consulting | Sundew" />
+    <meta property="twitter:title" content="Health Tech &amp; Health Care Consulting | Zhilon" />
 
     <meta property="twitter:description" content="Sundew’s healthcare consulting helps organizations digitize their operations, improve patient outcomes, and stay competitive in an evolving digital landscape." />
 
-<meta property="twitter:image" content="assets/img/ogimg-300x200f9e3.html?v=1.1" />
+<meta property="twitter:image" content="assets/images/ogimg-300x200f9e3.html?v=1.1" />
 <meta property="twitter:url" content="index.html" />
-<link rel="stylesheet" href="assets/css/style6dfd.css?v=1764305494">
+<link rel="stylesheet" href="assets/css/dart-scss/stylebe22.css?v=1764305476">
 <style>
 .grecaptcha-badge {
     display: none !important;
     visibility: hidden;
+}
+
+/* Quality heading styles */
+.quality-heading {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+/* Responsive design improvements */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 0 20px;
+    }
+    
+    .grid-cols-2 {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+/* Dropdown menu styles */
+.dropdown-menu {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
 }
 </style>
 
@@ -69,17 +98,18 @@
 
 
 <link rel="stylesheet" href="assets/css/swiper-bundle.minf9e3.css?v=1.1">
-<!-- <link rel="stylesheet" href="https://sundewsolutions.com/frontend/assets/css/lenis.css?v=1.1"> -->
+<!-- <link rel="stylesheet" href="assets/css/lenis.css?v=1.1"> -->
 <link rel="stylesheet" href="assets/css/flag-icons.minf9e3.css?v=1.1">
 <link href="assets/css/select2.minf9e3.css?v=1.1" rel="stylesheet" />
-<!-- <link rel="stylesheet" href="https://sundewsolutions.com/assets/dart-scss/style.css?v=1764305494"> -->
-<link rel="stylesheet" href="assets/css/hammenu6dfd.css?v=1764305494">
-<link rel="stylesheet" href="assets/css/max-respo6dfd.css?v=1764305494">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lity/2.4.1/lity.min.css" />
+<!-- <link rel="stylesheet" href="assets/css/dart-scss/style.css?v=1764305476"> -->
+<link rel="stylesheet" href="assets/css/dart-scss/hammenube22.css?v=1764305476">
+<link rel="stylesheet" href="assets/css/dart-scss/max-respobe22.css?v=1764305476">
+<link rel="stylesheet" href="assets/cdnjs.cloudflare.com/ajax/libs/lity/2.4.1/lity.min.css" />
+<link rel="stylesheet" href="assets/css/custom-dropdown.css" />
 
 <style>
 
-        @import url('https://cdn.jsdelivr.net/npm/lenis@1.3.3/dist/lenis.min.css');
+        @import url('assets/cdn.jsdelivr.net/npm/lenis%401.3.3/dist/lenis.min.css');
 
         html.lenis,
         html.lenis body {
@@ -103,10 +133,20 @@
             overflow: hidden;
         }
     </style>
+    <script>
+        window.addEventListener('scroll', function () {
+            const logo = document.getElementById('logo-img');
+            if (window.scrollY > 100) {
+                logo.src = 'assets/images/Logo_Blue.svg';
+            } else {
+                logo.src = 'assets/images/Logo_White.svg';
+            }
+        });
+    </script>
 </head>
 <body id="back-to-top">
     
-<div id="include-header"></div>
+
 
 </div>
     <main>
@@ -148,8 +188,8 @@
         <div class="d-grid justify-end">
             <div class="cols d-grid grid-cols-auto-2fr items-end gap-3 max-w-2xl">
                 <figure><img
-                        src="assets/img/industries/healthcaref9e3.svg?v=1.1"
-                        alt="sundew" class="main-img"></figure>
+                        src="assets/images/industries/healthcaref9e3.svg?v=1.1"
+                        alt="zhilon" class="main-img"></figure>
                 <div class="flow-rootX5">
                     <p class="h3">We optimize complex healthcare workflows to increase operational efficiency while reducing clinical risks.</p>
                     <p class="h5">Our solutions support care teams to deliver excellent patient care while ensuring patient safety and better clinical decisions.</p>
@@ -178,8 +218,8 @@
                         <div class="img-sec">
 
                             <figure><img
-                                    src="assets/img/commitments-img16f9e3.svg?v=1.1"
-                                    alt="sundew">
+                                    src="assets/images/commitments-img16f9e3.svg?v=1.1"
+                                    alt="zhilon">
                             </figure>
                         </div>
                     </div>
@@ -191,8 +231,8 @@
                         <p class="h4 sec-heading">Fragmented <br> patient care platforms</p>
                         <div class="img-sec">
                             <figure><img
-                                    src="assets/img/commitments-img17f9e3.svg?v=1.1"
-                                    alt="sundew">
+                                    src="assets/images/commitments-img17f9e3.svg?v=1.1"
+                                    alt="zhilon">
                             </figure>
                         </div>
                     </div>
@@ -205,8 +245,8 @@
                         <p class="h4 sec-heading">Limited insight <br> across departments</p>
                         <div class="img-sec">
                             <figure><img
-                                    src="assets/img/commitments-img18f9e3.svg?v=1.1"
-                                    alt="sundew">
+                                    src="assets/images/commitments-img18f9e3.svg?v=1.1"
+                                    alt="zhilon">
                             </figure>
                         </div>
                     </div>
@@ -219,8 +259,8 @@
                         <p class="h4 sec-heading">Slow adoption of <br> digital health solutions</p>
                         <div class="img-sec">
                             <figure><img
-                                    src="assets/img/commitments-img19f9e3.svg?v=1.1"
-                                    alt="sundew">
+                                    src="assets/images/commitments-img19f9e3.svg?v=1.1"
+                                    alt="zhilon">
                             </figure>
                         </div>
                     </div>
@@ -233,8 +273,8 @@
                         <p class="h4 sec-heading">Inconsistent patient <br> & provider experiences</p>
                         <div class="img-sec">
                             <figure><img
-                                    src="assets/img/commitments-img20f9e3.svg?v=1.1"
-                                    alt="sundew">
+                                    src="assets/images/commitments-img20f9e3.svg?v=1.1"
+                                    alt="zhilon">
                             </figure>
                         </div>
                     </div>
@@ -247,8 +287,8 @@
                         <p class="h4 sec-heading">Inefficient <br> data-driven care decisions</p>
                         <div class="img-sec">
                             <figure><img
-                                    src="assets/img/commitments-img21f9e3.svg?v=1.1"
-                                    alt="sundew">
+                                    src="assets/images/commitments-img21f9e3.svg?v=1.1"
+                                    alt="zhilon">
                             </figure>
                         </div>
                     </div>
@@ -446,7 +486,7 @@
         <div class="flow-rootX9">
             <div class="cols max-w-3xl flow-rootX3">
                 <h2 class="h2">Next-Gen  <span class="c--Cblue">Healthcare Operations</span></h2>
-                <p class="fw--L h5">Sundew transforms healthcare operations to be more agile. We simplify workflows and integrate systems to help care teams deliver consistent, high-quality outcomes while maintaining patient trust.</p>
+                <p class="fw--L h5">Zhilon transforms healthcare operations to be more agile. We simplify workflows and integrate systems to help care teams deliver consistent, high-quality outcomes while maintaining patient trust.</p>
             </div>
             <ul class="d-grid grid-cols-4 gap-1 h5 md:grid-cols-1 md:gap-4 lg:grid-cols-2 lg:gap-2">
                 <li class="bg--Cgray5 hvr:bg--Cblue hvr:c--Cwhite">Improve <br> Clinical Workflows</li>
@@ -483,7 +523,7 @@
                                     alt="sundew"></figure>
                         </div>
                         <div class="decp h5x max-w-xxl">
-                            <p>Sundew has supported leading hospitals and healthtech providers worldwide, ensuring operational competence, data security, and innovative product delivery.</p>
+                            <p>Zhilon has supported leading hospitals and healthtech providers worldwide, ensuring operational competence, data security, and innovative product delivery.</p>
                         </div>
                     </li>
                     <li>
@@ -559,7 +599,7 @@
                                                 <div class="sec1 flow-rootX4">
     <a href="case-studies/improving-healthcare-decision-making-and-efficiency-with-enterprise-analytics.html">
         <figure class="ar-landscape">
-            <img class="overlay" src="storage/projects/thumbnail_72976bb99765767eb7e9c92035732cedf9e3.webp?v=1.1" alt="sundew"> 
+            <img class="overlay" src="storage/projects/thumbnail_72976bb99765767eb7e9c92035732cedf9e3.webp?v=1.1" alt="zhilon"> 
         </figure>
     </a>
     <div class="decp flow-rootX2 max-w-md">
@@ -586,15 +626,15 @@
                 <div class="swiper-pagination4 d-flex gap-3">
                     <div class="swiper-button-prev">
                         <figure>
-                            <img src="assets/img/arrow-forwardf9e3.svg?v=1.1"
-                                alt="sundew">
+                            <img src="assets/images/arrow-forwardf9e3.svg?v=1.1"
+                                alt="zhilon">
                         </figure>
 
                     </div>
                     <div class="swiper-button-next">
                         <figure>
-                            <img src="assets/img/arrow-forwardf9e3.svg?v=1.1"
-                                alt="sundew">
+                            <img src="assets/images/arrow-forwardf9e3.svg?v=1.1"
+                                alt="zhilon">
                         </figure>
                     </div>
                 </div>
@@ -604,8 +644,8 @@
                 <div class="swiper-wrapper">
                                             <div class="swiper-slide">
                             <figure>
-                                <img src="assets/img/industry/ecommercef9e3.webp?v=1.1" 
-                                    alt="sundew">
+                                <img src="assets/images/industry/ecommercef9e3.webp?v=1.1" 
+                                    alt="zhilon">
                             </figure>
                             <div class="decp d-flex justify-between f-direction c--Cwhite">
                                 <p class="h4">Ecommerce </p>
@@ -614,8 +654,8 @@
                         </div>
                                             <div class="swiper-slide">
                             <figure>
-                                <img src="assets/img/industry/insurancef9e3.webp?v=1.1" 
-                                    alt="sundew">
+                                <img src="assets/images/industry/insurancef9e3.webp?v=1.1" 
+                                    alt="zhilon">
                             </figure>
                             <div class="decp d-flex justify-between f-direction c--Cwhite">
                                 <p class="h4">Insurance &amp; Warranty</p>
@@ -624,8 +664,8 @@
                         </div>
                                             <div class="swiper-slide">
                             <figure>
-                                <img src="assets/img/industry/luxuryf9e3.webp?v=1.1" 
-                                    alt="sundew">
+                                <img src="assets/images/industry/luxuryf9e3.webp?v=1.1" 
+                                    alt="zhilon">
                             </figure>
                             <div class="decp d-flex justify-between f-direction c--Cwhite">
                                 <p class="h4">Luxury &amp; Retail</p>
@@ -634,8 +674,8 @@
                         </div>
                                             <div class="swiper-slide">
                             <figure>
-                                <img src="assets/img/industry/educationf9e3.webp?v=1.1" 
-                                    alt="sundew">
+                                <img src="assets/images/industry/educationf9e3.webp?v=1.1" 
+                                    alt="zhilon">
                             </figure>
                             <div class="decp d-flex justify-between f-direction c--Cwhite">
                                 <p class="h4">Education &amp; Edutech </p>
@@ -644,8 +684,8 @@
                         </div>
                                             <div class="swiper-slide">
                             <figure>
-                                <img src="assets/img/industry/professionalf9e3.webp?v=1.1" 
-                                    alt="sundew">
+                                <img src="assets/images/industry/professionalf9e3.webp?v=1.1" 
+                                    alt="zhilon">
                             </figure>
                             <div class="decp d-flex justify-between f-direction c--Cwhite">
                                 <p class="h4">Professional Services</p>
@@ -660,9 +700,28 @@
     
 
 
-
-<div id="include-footer"></div>
-  <script src="assets/js/scripts.js"></script>
+<script>
+// Logo functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const logo = document.getElementById('logo-img');
+    if (logo) {
+        logo.addEventListener('click', function() {
+            window.location.href = 'index.html';
+        });
+    }
+    
+    // Mobile menu toggle
+    const hamburger = document.querySelector('.hamburger');
+    const menu = document.querySelector('.abs-menu');
+    
+    if (hamburger && menu) {
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('is-active');
+            menu.classList.toggle('is-active');
+        });
+    }
+});
+</script>
 
     <!-- scripts -->
     <script type="text/javascript" src="assets/js/jquery-3.7.1.min.js"></script>
@@ -673,18 +732,18 @@
 <script type="text/javascript"
     src="assets/js/SplitText.minf9e3.js?v=1.1"></script>
 <script src="assets/js/select2.minf9e3.js?v=1.1"></script>
-<script src="https://unpkg.com/lenis@1.3.8/dist/lenis.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="assets/unpkg.com/lenis%401.3.8/dist/lenis.min.js"></script>
+<script src="assets/cdn.jsdelivr.net/npm/swiper%4011/swiper-bundle.min.js"></script>
 <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ModifiersPlugin.min.js"></script> -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lity/2.4.1/lity.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
+<script src="assets/cdnjs.cloudflare.com/ajax/libs/lity/2.4.1/lity.min.js"></script>
+<script src="assets/cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
 <script type="text/javascript"
     src="assets/js/frontendf9e3.js?v=1.1"></script>
-<script src="../www.google.com/recaptcha/api5108.js?render=6LdjkOIoAAAAADDHhS3rJMg4jC4ZtokpMU6g9iF3"></script>
+<script src="assets/www.google.com/recaptcha/api5108.js?render=6LdjkOIoAAAAADDHhS3rJMg4jC4ZtokpMU6g9iF3"></script>
 <script type="text/javascript" src="assets/js/commonf9e3.js?v=1.1"></script>
 <script type="text/javascript"
     src="assets/js/contactf9e3.js?v=1.1"></script>
-<script src="assets/js/common/custom_inputf9e3.js?v=1.1"></script>
+<script src="assets/js/custom_inputf9e3.js?v=1.1"></script>
 <!-- phone field -->
 <style>
     @import url("assets/js/intl-tel/css/intlTelInput.minf9e3.css?v=1.1");
@@ -694,5 +753,5 @@
 
 
 
-<!-- Mirrored from sundewsolutions.com/healthcare by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 28 Nov 2025 04:56:40 GMT -->
+<!-- Mirrored from zhilonsolutions.com/healthcare by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 28 Nov 2025 04:56:40 GMT -->
 </html>
