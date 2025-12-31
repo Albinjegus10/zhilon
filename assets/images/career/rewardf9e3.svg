@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="82" viewBox="0 0 90 82">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #0035f5;
+        stroke-width: 2px;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M24.825,1s-18.7,35.524,11.7,58.852A11.661,11.661,0,0,1,24.294,69.4V80H67.365V69.4s-11.255-.353-12.23-9.544C55.135,59.852,85,38.468,66.3,1H24.825Z"/>
+  <path class="cls-1" d="M29.079,20.617s0.62-6.362,2.127-9.544H49.818"/>
+  <path class="cls-1" d="M72.75,12.007H81v21.98S79.134,48.461,65.089,49"/>
+  <path id="Shape_4_copy" data-name="Shape 4 copy" class="cls-1" d="M19.25,12.007H11v21.98S12.866,48.461,26.911,49"/>
+</svg>
