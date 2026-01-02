@@ -1,4 +1,0 @@
-git checkout fiximage-paths
-git add .
-git commit -m "Update website files"
-git push origin fiximage-paths
