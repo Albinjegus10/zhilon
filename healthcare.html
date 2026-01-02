@@ -7,12 +7,12 @@
 <meta name="format-detection" content="telephone=no">
 <meta name="_token" content="spUaFQXFr6hBfEOtiQY3G502WUbQtfrSb14h7p2d" />
 <link rel="shortcut icon" href="assets/images/fav-icon.svg" />
-<link rel="icon" type="image/svg" href="assets/images/fav-icon.svg" sizes="32x32" />
-<link rel="icon" type="image/svg" href="assets/images/fav-icon.svg" sizes="16x16" />
-<title>
-    Health Tech &amp; Health Care Consulting | Zhilon
-    
-</title>
+ <link rel="shortcut icon" href="assets/images/browser.png" />
+    <link rel="icon" type="image/png" href="assets/images/browser.png" sizes="16x16"/>
+    <link rel="icon" type="image/png" href="assets/images/browser.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="assets/images/browser.png" sizes="48x48" />
+    <link rel="icon" type="image/png" href="assets/images/browser.png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="assets/images/browser.png" sizes="180x180" />
 
 <meta property="og:image" content="assets/images/schema_zhilon.jpg" />
 
@@ -87,11 +87,22 @@
             overflow: hidden;
         }
     </style>
+    <script>
+        window.addEventListener('scroll', function() {
+            const logo = document.getElementById('logo-img');
+            if (window.scrollY > 100) {
+                logo.src = 'frontend/assets/img/Logo_Blue.svg';
+            } else {
+                logo.src = 'frontend/assets/img/Logo_White.svg';
+            }
+        });
+    </script>
 </head>
 <body id="back-to-top">
 
 
-      <header>
+ 
+  <header>
     <div class="main-container">
         <div class="d-grid grid-cols-auto-2fr menu-wrap justify-between items-center gap-4 lg:gap-2">
             <div class="sec1 logo-sec max-w-xs lg:max-w-full ">
@@ -162,27 +173,15 @@
                                                             <p class="fw--L h8 sub-service">Digital Strategy &
                                                                 Optimization</p>
                                                             <ul class="flow-rootx menu-items h5x">
-                                                                <li><a href="seo.html">
+                                                                <li><a href="customer-journey-optimization.html">
                                                                         <figure><img
                                                                                 src="assets/images/arrow-forwardf9e3.svg"
                                                                                 alt="zhilon"></figure> Customer
                                                                         Journey
                                                                         Optimization
                                                                     </a></li>
-                                                                <li><a href="mar-tech-advisory.html">
-                                                                        <figure><img
-                                                                                src="assets/images/arrow-forwardf9e3.svg"
-                                                                                alt="zhilon"></figure> MarTech
-                                                                        Advisory
-                                                                    </a></li>
-                                                                <li><a
-                                                                        href="campaign-strategy-execution.html">
-                                                                        <figure><img
-                                                                                src="assets/images/arrow-forwardf9e3.svg"
-                                                                                alt="zhilon"></figure> Campaign
-                                                                        Strategy
-                                                                        Execution
-                                                                    </a></li>
+                                                            
+                                                             
                                                                 <li><a href="performance-marketing-ai.html">
                                                                         <figure><img
                                                                                 src="assets/images/arrow-forwardf9e3.svg"
@@ -287,12 +286,7 @@
                                                                                 alt="zhilon"></figure>
                                                                         Advanced Analytics
                                                                     </a></li>
-                                                                <li><a href="sap-data-analytics.html">
-                                                                        <figure><img
-                                                                                src="assets/images/arrow-forwardf9e3.svg"
-                                                                                alt="zhilon"></figure> SAP
-                                                                        Data & Analytics
-                                                                    </a></li>
+                                                        
                                                             </ul>
                                                         </div>
                                                         <div class="sec1 flow-rootX">
@@ -394,12 +388,7 @@
                                                         <div class="sec1 flow-rootX">
                                                             <p class="fw--L h8 sub-service">Design & Development</p>
                                                             <ul class="flow-rootx menu-items h5x">
-                                                                <li><a href=brand-ethos-design.html>
-                                                                        <figure><img
-                                                                                src="assets/images/arrow-forwardf9e3.svg"
-                                                                                alt="zhilon"></figure> 
-                                                                        Design Websites
-                                                                    </a></li>
+                                                                
                                                                 <li><a href=web-development-and-design.html>
                                                                         <figure><img
                                                                                 src="assets/images/arrow-forwardf9e3.svg"
@@ -776,20 +765,7 @@
                                                                 </clipPath>
                                                             </defs>
                                                         </svg>Cloud DevSecOps</a></li>
-                                                <li><a href=brand-ethos-design.html><svg
-                                                            xmlns="http://www.w3.org/2000/svg" width="14" height="14"
-                                                            viewBox="0 0 14 14" fill="none">
-                                                            <g clip-path="url(#clip0_4_16)">
-                                                                <path
-                                                                    d="M12.35 7.34999H0.300049V6.64999H12.35L6.50005 0.799988L7.00005 0.299988L13.7 6.99999L7.00005 13.7L6.50005 13.2L12.35 7.34999Z"
-                                                                    fill="#0035F5"></path>
-                                                            </g>
-                                                            <defs>
-                                                                <clipPath id="clip0_4_16">
-                                                                    <rect width="14" height="14" fill="white"></rect>
-                                                                </clipPath>
-                                                            </defs>
-                                                        </svg>Brand Ethos Design</a></li>
+                                                
                                                 <li><a href="web-development-and-design.html"><svg
                                                             xmlns="http://www.w3.org/2000/svg" width="14" height="14"
                                                             viewBox="0 0 14 14" fill="none">
@@ -804,48 +780,9 @@
                                                                 </clipPath>
                                                             </defs>
                                                         </svg>Web Development & Design</a></li>
-                                                <li><a href="seo.html"><svg
-                                                            xmlns="http://www.w3.org/2000/svg" width="14" height="14"
-                                                            viewBox="0 0 14 14" fill="none">
-                                                            <g clip-path="url(#clip0_4_16)">
-                                                                <path
-                                                                    d="M12.35 7.34999H0.300049V6.64999H12.35L6.50005 0.799988L7.00005 0.299988L13.7 6.99999L7.00005 13.7L6.50005 13.2L12.35 7.34999Z"
-                                                                    fill="#0035F5"></path>
-                                                            </g>
-                                                            <defs>
-                                                                <clipPath id="clip0_4_16">
-                                                                    <rect width="14" height="14" fill="white"></rect>
-                                                                </clipPath>
-                                                            </defs>
-                                                        </svg>AEO, SEO & Content</a></li>
-                                                <li><a href="mar-tech-advisory.html"><svg
-                                                            xmlns="http://www.w3.org/2000/svg" width="14" height="14"
-                                                            viewBox="0 0 14 14" fill="none">
-                                                            <g clip-path="url(#clip0_4_16)">
-                                                                <path
-                                                                    d="M12.35 7.34999H0.300049V6.64999H12.35L6.50005 0.799988L7.00005 0.299988L13.7 6.99999L7.00005 13.7L6.50005 13.2L12.35 7.34999Z"
-                                                                    fill="#0035F5"></path>
-                                                            </g>
-                                                            <defs>
-                                                                <clipPath id="clip0_4_16">
-                                                                    <rect width="14" height="14" fill="white"></rect>
-                                                                </clipPath>
-                                                            </defs>
-                                                        </svg>MarTech Advisory</a></li>
-                                                <li><a href="sap-data-analytics.html"><svg
-                                                            xmlns="http://www.w3.org/2000/svg" width="14" height="14"
-                                                            viewBox="0 0 14 14" fill="none">
-                                                            <g clip-path="url(#clip0_4_16)">
-                                                                <path
-                                                                    d="M12.35 7.34999H0.300049V6.64999H12.35L6.50005 0.799988L7.00005 0.299988L13.7 6.99999L7.00005 13.7L6.50005 13.2L12.35 7.34999Z"
-                                                                    fill="#0035F5"></path>
-                                                            </g>
-                                                            <defs>
-                                                                <clipPath id="clip0_4_16">
-                                                                    <rect width="14" height="14" fill="white"></rect>
-                                                                </clipPath>
-                                                            </defs>
-                                                        </svg>SAP Data & Analytics</a></li>
+                                              
+                                               
+                            
                                                 <li><a href="advanced-analytics.html"><svg
                                                             xmlns="http://www.w3.org/2000/svg" width="14" height="14"
                                                             viewBox="0 0 14 14" fill="none">
@@ -1303,7 +1240,7 @@
                         <div class="title h4 d-flex justify-between items-center">
                             <p class="fw--M">Experience </p>
                             <figure><img
-                                    src="assets/images/separator-1.svg"
+                                    src="assets/images/separator-12eef.svg"
                                     alt="zhilon"></figure>
                         </div>
                         <div class="decp h5x max-w-xxl">
@@ -1314,7 +1251,7 @@
                         <div class="title h4 d-flex justify-between items-center">
                             <p class="fw--M">Domain Knowledge </p>
                             <figure><img
-                                    src="assets/images/separator-1.svg"
+                                    src="assets/images/separator-12eef.svg"
                                     alt="zhilon"></figure>
                         </div>
                         <div class="decp h5x max-w-xxl">
@@ -1325,7 +1262,7 @@
                         <div class="title h4 d-flex justify-between items-center">
                             <p class="fw--M">Technology Expertise </p>
                             <figure><img
-                                    src="assets/images/separator-1.svg"
+                                    src="assets/images/separator-12eef.svg"
                                     alt="zhilon"></figure>
                         </div>
                         <div class="decp h5x max-w-xxl">
@@ -1336,7 +1273,7 @@
                         <div class="title h4 d-flex justify-between items-center">
                             <p class="fw--M">Accomplishment </p>
                             <figure><img
-                                    src="assets/images/separator-1.svg"
+                                    src="assets/images/separator-12eef.svg"
                                     alt="zhilon"></figure>
                         </div>
                         <div class="decp h5x max-w-xxl">
@@ -1388,9 +1325,9 @@
     </a>
     <div class="decp flow-rootX2 max-w-md">
                      <p class="h8 badge">Case Study</p>
-                <p class="h4"><a href="case-studies/improving-healthcare-decision-making-and-efficiency-with-enterprise-analytics.html">Improving Healthcare Decision-Making and Efficiency with Enterprise Analytics</a></p>
+                <p class="h4"><a href="#">Improving Healthcare Decision-Making and Efficiency with Enterprise Analytics</a></p>
         <p class="h6 c--Cgray">Type of Customer &amp;amp; DomainThe customer is a leading healthcare provider and payer based in North America, specializing in providing services such as disease outcome prediction, preventive care, and medical policy enhancement.They cater to both patients and healthcare insurers, managing vast amounts of data generated from clinical care, patient records, and operational activities. This data is essential for improving healthcare services, ensuring accurate insurance coverage, and enhancing policy management.Problem Statement / ContextThe client faced several challenges in handling the enormous volume of healthcare data across various systems. This fragmented data was crucial for making informed decisions, but the lack of effective data management processes posed difficulties in improving service quality.They needed to upgrade their data warehousing and business intelligence (BI) capabilities to generate more accurate reports for better business analysis. </p>
-        <a href="case-studies/improving-healthcare-decision-making-and-efficiency-with-enterprise-analytics.html" class="c2a">Read More<svg xmlns="http://www.w3.org/2000/svg" height="24px"
+        <a href="#" class="c2a">Read More<svg xmlns="http://www.w3.org/2000/svg" height="24px"
                 viewBox="0 -960 960 960" width="24px" fill="#fff">
                 <path
                     d="M655-686 254-286q-4 4-9.5 3.5T235-287q-4-4-4-9t4-9l400-401H269q-5.95 0-9.98-4.04-4.02-4.03-4.02-10 0-5.96 4.02-9.96 4.03-4 9.98-4h384q12.75 0 21.38 8.62Q683-716.75 683-704v384q0 5.95-4.04 9.98-4.03 4.02-10 4.02-5.96 0-9.96-4.02-4-4.03-4-9.98v-366Z">
